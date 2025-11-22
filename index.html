@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ganesh G Hegde | Cybersecurity & Tech Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Personal portfolio of Your Name – showcasing skills, projects, papers, and social links."
+  />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome for social icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-5v5g53+u0oxOZ9wL7VL8vG7SUX0pT4UP0/YdR7Q/2rIVz0AfqWkR2+uL1G+8L3UliO1jXF0iDNy1DJ1tYkQWhw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+    :root {
+      --bg: #050816;
+      --bg-alt: #0b1020;
+      --card-bg: #111827;
+      --accent: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.15);
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border: #1f2933;
+      --radius-lg: 1.25rem;
+      --radius-md: 0.75rem;
+      --shadow-soft: 0 20px 35px rgba(15, 23, 42, 0.75);
+      --max-width: 1080px;
+      --transition: 180ms ease-out;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top left, #111827 0, #020617 45%, #000 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(
+        to bottom,
+        rgba(15, 23, 42, 0.95),
+        rgba(15, 23, 42, 0.7),
+        transparent
+      );
+      border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 0;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .nav-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 20% 20%, #4f46e5, #0ea5e9);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #e5e7eb;
+      box-shadow: 0 0 0 2px rgba(148, 163, 184, 0.5);
+    }
+
+    .nav-title {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .nav-title span {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      padding-bottom: 0.1rem;
+      border-bottom: 1px solid transparent;
+      transition: color var(--transition), border-color var(--transition),
+        transform var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: #f9fafb;
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    main {
+      flex: 1;
+      padding: 2.5rem 0 3rem;
+    }
+
+    section {
+      padding: 3.5rem 0 0;
+      scroll-margin-top: 80px;
+    }
+
+    /* Hero */
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.8fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      border-radius: 999px;
+      padding: 0.2rem 0.7rem 0.2rem 0.25rem;
+      background: radial-gradient(circle at 0 0, rgba(96, 165, 250, 0.22), transparent),
+        rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      font-size: 0.7rem;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+    }
+
+    .badge-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 20% 20%, #22c55e, #16a34a);
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 3vw, 2.7rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero-title span {
+      background: linear-gradient(to right, #6366f1, #22c55e);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 32rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform var(--transition), box-shadow var(--transition),
+        border-color var(--transition), background var(--transition),
+        color var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+      box-shadow: 0 15px 25px rgba(15, 23, 42, 0.7);
+      color: #f9fafb;
+      font-weight: 500;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 20px 35px rgba(15, 23, 42, 0.9);
+    }
+
+    .btn-outline {
+      border-color: rgba(148, 163, 184, 0.5);
+      background: rgba(15, 23, 42, 0.8);
+      color: var(--muted);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: #e5e7eb;
+      background: rgba(15, 23, 42, 0.9);
+      transform: translateY(-1px);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .hero-meta-label {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.7rem;
+      color: #6b7280;
+    }
+
+    .hero-meta-value {
+      color: #e5e7eb;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top, #111827 0, #020617 55%);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem 1.2rem;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: -20%;
+      background:
+        radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.15), transparent 55%),
+        radial-gradient(circle at 100% 0, rgba(139, 92, 246, 0.18), transparent 60%),
+        radial-gradient(circle at 50% 120%, rgba(34, 197, 94, 0.18), transparent 60%);
+      opacity: 0.7;
+      z-index: -1;
+    }
+
+    .hero-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 999px;
+      border: 2px solid rgba(148, 163, 184, 0.6);
+      background: radial-gradient(circle at 20% 10%, #f97316, #be123c);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #f9fafb;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.8);
+    }
+
+    .hero-card-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .hero-card-role {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hero-card-pill {
+      font-size: 0.75rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--muted);
+    }
+
+    .skills-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+      margin-top: 0.4rem;
+    }
+
+    .chip {
+      font-size: 0.72rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: rgba(15, 23, 42, 0.85);
+      color: #e5e7eb;
+      backdrop-filter: blur(10px);
+    }
+
+    .social-row {
+      display: flex;
+      gap: 0.6rem;
+      margin-bottom: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      font-size: 0.75rem;
+      background: rgba(15, 23, 42, 0.9);
+      cursor: pointer;
+      transition: border-color var(--transition), background var(--transition),
+        transform var(--transition);
+    }
+
+    .social-pill i {
+      font-size: 0.9rem;
+    }
+
+    .social-pill:hover {
+      border-color: var(--accent);
+      background: rgba(15, 23, 42, 0.95);
+      transform: translateY(-1px);
+    }
+
+    .hero-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+      padding-top: 0.5rem;
+      border-top: 1px dashed rgba(148, 163, 184, 0.4);
+      margin-top: 0.3rem;
+    }
+
+    .hero-card-metric {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+
+    .hero-card-metric span:first-child {
+      font-weight: 500;
+      color: #e5e7eb;
+    }
+
+    /* Sections */
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1.5rem;
+      gap: 1rem;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #9ca3af;
+    }
+
+    .section-title span {
+      color: #e5e7eb;
+    }
+
+    .section-subtitle {
+      font-size: 0.85rem;
+      color: var(--muted);
+      max-width: 26rem;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      padding: 1rem;
+      box-shadow: 0 18px 30px rgba(15, 23, 42, 0.7);
+      transition: transform var(--transition), box-shadow var(--transition),
+        border-color var(--transition), background var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 25px 40px rgba(15, 23, 42, 0.9);
+      border-color: rgba(129, 140, 248, 0.8);
+      background: radial-gradient(circle at top, #020617 0, #020617 35%, #020617 100%);
+    }
+
+    .card-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #6b7280;
+      margin-bottom: 0.3rem;
+    }
+
+    .card-title {
+      font-size: 0.97rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .card-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .card-description {
+      font-size: 0.82rem;
+      color: #d1d5db;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      padding: 0.18rem 0.45rem;
+      border-radius: 999px;
+      background: rgba(55, 65, 81, 0.9);
+      color: #e5e7eb;
+    }
+
+    .card-links {
+      display: flex;
+      justify-content: flex-start;
+      gap: 0.6rem;
+      font-size: 0.78rem;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: #a5b4fc;
+      cursor: pointer;
+      transition: color var(--transition), transform var(--transition);
+    }
+
+    .card-link:hover {
+      color: #c7d2fe;
+      transform: translateY(-1px);
+    }
+
+    /* Skills section */
+
+    .skills-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
+      gap: 1.5rem;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .skills-list strong {
+      color: #e5e7eb;
+      font-weight: 500;
+    }
+
+    .skills-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .skills-badge {
+      font-size: 0.75rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(129, 140, 248, 0.7);
+    }
+
+    /* Contact */
+
+    .contact-card {
+      max-width: 540px;
+      margin-top: 0.5rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 0.7rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .contact-item i {
+      font-size: 0.9rem;
+      color: #a5b4fc;
+    }
+
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      padding: 1.4rem 0 1.8rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    footer .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-card {
+        order: -1;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+      }
+      main {
+        padding-top: 1.6rem;
+      }
+      section {
+        padding-top: 3rem;
+      }
+      .skills-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="container nav">
+        <div class="nav-left">
+          <div class="nav-logo">Y</div>
+          <div class="nav-title">
+            <span>Ganesh G Hegde</span><br />
+            <small>Cybersecurity | Cloud | Research</small>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#papers">Papers</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <!-- Hero / About -->
+        <section id="about">
+          <div class="hero">
+            <div>
+              <div class="badge">
+                <span class="badge-dot"></span>
+                Open to roles in Security Engineering & Threat Hunting
+              </div>
+              <h1 class="hero-title">
+                Hi, I'm Ganesh <br />
+                Cybersecurity Professional & Researcher
+              </h1>
+              <p class="hero-subtitle">
+                I specialize in defending enterprise environments with tools like
+                Microsoft Defender,Trend Micro, Crowstrike, Symantec and creating detection logic, and researching
+                adversary TTPs. I also enjoy sharing knowledge through talks,
+                blogs, and research papers.
+              </p>
+
+              <div class="hero-buttons">
+                <a href="https://github.com/your-github" class="btn btn-primary" target="_blank">
+                  <i class="fa-brands fa-github"></i>
+                  View GitHub Portfolio
+                </a>
+                <a href="#projects" class="btn btn-outline">
+                  <i class="fa-solid fa-diagram-project"></i>
+                  Explore Projects
+                </a>
+              </div>
+
+              <div class="hero-meta">
+                <div class="hero-meta-item">
+                  <span class="hero-meta-label">Primary Stack</span>
+                  <span class="hero-meta-value">Defender, Azure, KQL, SIEM</span>
+                </div>
+                <div class="hero-meta-item">
+                  <span class="hero-meta-label">Focus Areas</span>
+                  <span class="hero-meta-value">Threat Hunting • CTI • Incident Response</span>
+                </div>
+              </div>
+            </div>
+
+            <aside class="hero-card">
+              <div class="hero-card-header">
+                <div style="display:flex; gap:0.7rem; align-items:center;">
+                  <div class="hero-avatar">Y</div>
+                  <div>
+                    <div class="hero-card-name">Your Name</div>
+                    <div class="hero-card-role">Cybersecurity Analyst / Researcher</div>
+                  </div>
+                </div>
+                <div class="hero-card-pill">
+                  <i class="fa-solid fa-location-dot"></i> Bengaluru, India
+                </div>
+              </div>
+
+              <div class="skills-cloud">
+                <span class="chip">Microsoft Defender</span>
+                <span class="chip">Azure Security</span>
+                <span class="chip">Threat Hunting (KQL)</span>
+                <span class="chip">MITRE ATT&CK</span>
+                <span class="chip">Incident Response</span>
+                <span class="chip">Linux & Scripting</span>
+              </div>
+
+              <div class="social-row">
+                <a
+                  href="https://www.linkedin.com/in/your-linkedin"
+                  target="_blank"
+                  class="social-pill"
+                >
+                  <i class="fa-brands fa-linkedin"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  href="https://github.com/your-github"
+                  target="_blank"
+                  class="social-pill"
+                >
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="https://twitter.com/your-handle"
+                  target="_blank"
+                  class="social-pill"
+                >
+                  <i class="fa-brands fa-x-twitter"></i>
+                  <span>Twitter</span>
+                </a>
+                <a
+                  href="mailto:youremail@example.com"
+                  class="social-pill"
+                >
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>Email</span>
+                </a>
+              </div>
+
+              <div class="hero-card-footer">
+                <div class="hero-card-metric">
+                  <span>4+ years</span>
+                  <span>Professional experience</span>
+                </div>
+                <div class="hero-card-metric">
+                  <span>Security</span>
+                  <span>Blue team & research</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+          <div class="section-header">
+            <h2 class="section-title"><span>Skills</span> & Tech Stack</h2>
+            <p class="section-subtitle">
+              A quick snapshot of the security domains, tools, and technologies
+              I work with regularly.
+            </p>
+          </div>
+
+          <div class="skills-layout card contact-card">
+            <div class="skills-list">
+              <p>
+                <strong>Security Operations & Detection:</strong>
+                Microsoft Defender, EDR/XDR, SIEM, alert triage, incident
+                handling.
+              </p>
+              <p>
+                <strong>Threat Hunting & CTI:</strong>
+                KQL, log analysis, ATT&CK-based hunting, adversary emulation.
+              </p>
+              <p>
+                <strong>Cloud & Infrastructure:</strong>
+                Azure, Windows Server, Linux (Kali, CentOS), virtualization & labs.
+              </p>
+              <p>
+                <strong>Scripting & Automation:</strong>
+                Python, PowerShell, Bash – for automating investigations and
+                reporting.
+              </p>
+            </div>
+
+            <div class="skills-badges">
+              <span class="skills-badge">KQL & Defender</span>
+              <span class="skills-badge">Azure Security</span>
+              <span class="skills-badge">Windows & Linux</span>
+              <span class="skills-badge">Network Security</span>
+              <span class="skills-badge">Incident Response</span>
+              <span class="skills-badge">Threat Modeling</span>
+              <span class="skills-badge">Malware Analysis (Basic)</span>
+              <span class="skills-badge">PowerShell</span>
+              <span class="skills-badge">Python</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+          <div class="section-header">
+            <h2 class="section-title"><span>Projects</span> & Labs</h2>
+            <p class="section-subtitle">
+              A selection of hands-on work, home labs, and tools that reflect my
+              practical approach to security.
+            </p>
+          </div>
+
+          <div class="cards-grid">
+            <!-- Project 1 -->
+            <article class="card">
+              <div class="card-label">Detection Engineering</div>
+              <h3 class="card-title">
+                Windows Post-Exploitation Detection Lab
+              </h3>
+              <p class="card-meta">KQL · Microsoft Defender · ATT&CK</p>
+              <p class="card-description">
+                Built a lab to simulate common post-exploitation techniques
+                (persistence, credential access, lateral movement) and
+                developed KQL hunting queries to detect suspicious patterns.
+              </p>
+              <div class="card-tags">
+                <span class="tag">KQL</span>
+                <span class="tag">Defender</span>
+                <span class="tag">Threat Hunting</span>
+              </div>
+              <div class="card-links">
+                <a
+                  href="https://github.com/your-github/windows-post-exploitation-lab"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-brands fa-github"></i> Repo
+                </a>
+                <a
+                  href="https://your-blog-or-notion-link.com/post-exploitation-lab"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Write-up
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="card">
+              <div class="card-label">Automation</div>
+              <h3 class="card-title">
+                KQL Query Helper for Security Analysts
+              </h3>
+              <p class="card-meta">Python · CLI Tool</p>
+              <p class="card-description">
+                A small tool that helps analysts generate common KQL queries by
+                answering a few prompts, reducing the time needed to start
+                investigations.
+              </p>
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">KQL</span>
+                <span class="tag">CLI</span>
+              </div>
+              <div class="card-links">
+                <a
+                  href="https://github.com/your-github/kql-query-helper"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-brands fa-github"></i> Repo
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="card">
+              <div class="card-label">Threat Modeling</div>
+              <h3 class="card-title">
+                IoT Smart Home Threat Model
+              </h3>
+              <p class="card-meta">MS Threat Modeling Tool · STRIDE</p>
+              <p class="card-description">
+                Modeled an IoT smart home system (TV, NAS, CCTV, cloud) to
+                identify threats across data flows and mapped them to STRIDE and
+                ATT&CK for better defensive coverage.
+              </p>
+              <div class="card-tags">
+                <span class="tag">Threat Modeling</span>
+                <span class="tag">IoT</span>
+                <span class="tag">STRIDE</span>
+              </div>
+              <div class="card-links">
+                <a
+                  href="https://github.com/your-github/iot-threat-model"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-brands fa-github"></i> Repo
+                </a>
+                <a
+                  href="https://your-blog-or-notion-link.com/iot-threat-model"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Case study
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 4 (placeholder) -->
+            <article class="card">
+              <div class="card-label">Blue Team Lab</div>
+              <h3 class="card-title">
+                Adversary Emulation with MITRE ATT&CK
+              </h3>
+              <p class="card-meta">Attack Simulation · Logging · Detection</p>
+              <p class="card-description">
+                Home lab to emulate selected techniques from APT/FIN threat
+                actors, capture telemetry, and design detections mapped to
+                ATT&CK tactics.
+              </p>
+              <div class="card-tags">
+                <span class="tag">MITRE ATT&CK</span>
+                <span class="tag">CTI</span>
+                <span class="tag">Detection</span>
+              </div>
+              <div class="card-links">
+                <a
+                  href="https://github.com/your-github/apt-emulation-lab"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-brands fa-github"></i> Repo
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Papers -->
+        <section id="papers">
+          <div class="section-header">
+            <h2 class="section-title"><span>Research</span> & Papers</h2>
+            <p class="section-subtitle">
+              Selected papers and writing where I dive deeper into emerging
+              threats, detection strategies, and security architectures.
+            </p>
+          </div>
+
+          <div class="cards-grid">
+            <!-- Paper 1 -->
+            <article class="card">
+              <div class="card-label">Paper</div>
+              <h3 class="card-title">
+                Title of Your Paper #1
+              </h3>
+              <p class="card-meta">
+                Conference / Journal · Year
+              </p>
+              <p class="card-description">
+                One or two lines about what the paper covers, the key problem it
+                addresses, and the main contribution or result.
+              </p>
+              <div class="card-tags">
+                <span class="tag">Threat Intelligence</span>
+                <span class="tag">Detection</span>
+              </div>
+              <div class="card-links">
+                <a
+                  href="https://link-to-paper-or-pdf.com"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-solid fa-file-pdf"></i> PDF
+                </a>
+                <a
+                  href="https://link-to-slides-or-talk.com"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-solid fa-person-chalkboard"></i> Slides / Talk
+                </a>
+              </div>
+            </article>
+
+            <!-- Paper 2 -->
+            <article class="card">
+              <div class="card-label">Article</div>
+              <h3 class="card-title">
+                Title of Your Paper / Blog #2
+              </h3>
+              <p class="card-meta">
+                Blog / Medium · Year
+              </p>
+              <p class="card-description">
+                Short description of the topic (e.g., detection engineering,
+                malware analysis, Azure security) and what readers will learn.
+              </p>
+              <div class="card-tags">
+                <span class="tag">Blue Team</span>
+                <span class="tag">Cloud Security</span>
+              </div>
+              <div class="card-links">
+                <a
+                  href="https://link-to-blog-post.com"
+                  target="_blank"
+                  class="card-link"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Read online
+                </a>
+              </div>
+            </article>
+
+            <!-- Paper 3 (placeholder) -->
+            <article class="card">
+              <div class="card-label">In Progress</div>
+              <h3 class="card-title">
+                Upcoming Work on Advanced Threat Hunting
+              </h3>
+              <p class="card-meta">
+                Draft · Expected Year
+              </p>
+              <p class="card-description">
+                Brief teaser about an upcoming paper or series you are working
+                on, such as a structured methodology for building KQL-based
+                detections from CTI reports.
+              </p>
+              <div class="card-tags">
+                <span class="tag">Research</span>
+                <span class="tag">Threat Hunting</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+          <div class="section-header">
+            <h2 class="section-title"><span>Contact</span> & Links</h2>
+            <p class="section-subtitle">
+              Want to discuss security, collaboration, or opportunities? Feel
+              free to reach out.
+            </p>
+          </div>
+
+          <div class="card contact-card">
+            <p>
+              I'm open to roles in security engineering, detection engineering,
+              and threat hunting, as well as collaboration on research or
+              community projects.
+            </p>
+
+            <div class="contact-row">
+              <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:youremail@example.com">
+                  youremail@example.com
+                </a>
+              </div>
+              <div class="contact-item">
+                <i class="fa-brands fa-linkedin"></i>
+                <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">
+                  linkedin.com/in/your-linkedin
+                </a>
+              </div>
+              <div class="contact-item">
+                <i class="fa-brands fa-github"></i>
+                <a href="https://github.com/your-github" target="_blank">
+                  github.com/your-github
+                </a>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-file-lines"></i>
+                <a href="https://link-to-your-resume.com" target="_blank">
+                  Download Resume
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <span>© <span id="year"></span> Your Name. All rights reserved.</span>
+        <span>Built with 💻 & ☕</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Auto-set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
